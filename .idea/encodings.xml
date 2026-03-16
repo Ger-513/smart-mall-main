@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/smart-mall-main/components/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/smart-mall-main/gateway/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/smart-mall-main/models/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/smart-mall-main/services/auth/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/smart-mall-main/services/cart/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/smart-mall-main/services/coupon/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/smart-mall-main/services/flash-sale/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/smart-mall-main/services/member/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/smart-mall-main/services/order/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/smart-mall-main/services/product/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/smart-mall-main/services/ruoyi/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/smart-mall-main/services/search/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/smart-mall-main/services/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/smart-mall-main/services/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/smart-mall-main/services/third-party/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/smart-mall-main/services/ware/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/smart-mall-main/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/smart-mall-main/src/main/resources" charset="UTF-8" />
+  </component>
+</project>
